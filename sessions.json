@@ -1,0 +1,52 @@
+[
+  {
+    "rink_slug": "rec-plex",
+    "rink_name": "St. Peters Rec-Plex",
+    "title": "Stick & Puck - St. Peters Rec-Plex",
+    "label": "All Ages",
+    "location": "5200 Mexico Rd, St Peters, MO 63376",
+    "start": "2026-03-10T11:15:00-05:00",
+    "end": "2026-03-10T12:15:00-05:00",
+    "source_url": "https://www.stpetersmo.net/484/Ice"
+  },
+  {
+    "rink_slug": "rec-plex",
+    "rink_name": "St. Peters Rec-Plex",
+    "title": "Stick & Puck - St. Peters Rec-Plex",
+    "label": "12 & Under",
+    "location": "5200 Mexico Rd, St Peters, MO 63376",
+    "start": "2026-03-12T15:15:00-05:00",
+    "end": "2026-03-12T16:15:00-05:00",
+    "source_url": "https://www.stpetersmo.net/484/Ice"
+  },
+  {
+    "rink_slug": "wentzville",
+    "rink_name": "Wentzville Ice Arena",
+    "title": "Stick 'N' Puck - Wentzville Ice Arena",
+    "label": "All Ages",
+    "location": "910 Main Plaza Dr, Wentzville, MO 63385",
+    "start": "2026-03-11T17:30:00-05:00",
+    "end": "2026-03-11T18:30:00-05:00",
+    "source_url": "https://www.wentzvillemo.gov/parks-and-recreation/parks-facilities/find-a-park-or-facility/wentzville-ice-arena/"
+  },
+  {
+    "rink_slug": "centene",
+    "rink_name": "Centene Community Ice Center",
+    "title": "Stick & Puck - Centene Community Ice Center",
+    "label": "Pre-K",
+    "location": "750 Casino Center Dr, Maryland Heights, MO 63043",
+    "start": "2026-03-14T09:00:00-05:00",
+    "end": "2026-03-14T10:00:00-05:00",
+    "source_url": "https://www.centenecommunityicecenter.com/hockey/stick-puck-1"
+  },
+  {
+    "rink_slug": "maryville",
+    "rink_name": "Maryville University Hockey Center",
+    "title": "Stick & Puck - Maryville University Hockey Center",
+    "label": "All Ages",
+    "location": "18383 Chesterfield Airport Rd, Chesterfield, MO 63005",
+    "start": "2026-03-17T16:00:00-05:00",
+    "end": "2026-03-17T17:00:00-05:00",
+    "source_url": "https://www.maryvilleuhc.com/player-resources/stick-puck/95588"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "rec-plex",
+    "name": "St. Peters Rec-Plex",
+    "city": "St. Peters, MO",
+    "distance_miles": 5,
+    "url": "https://www.stpetersmo.net/484/Ice"
+  },
+  {
+    "slug": "wentzville",
+    "name": "Wentzville Ice Arena",
+    "city": "Wentzville, MO",
+    "distance_miles": 15,
+    "url": "https://www.wentzvillemo.gov/parks-and-recreation/parks-facilities/find-a-park-or-facility/wentzville-ice-arena/"
+  },
+  {
+    "slug": "centene",
+    "name": "Centene Community Ice Center",
+    "city": "Maryland Heights, MO",
+    "distance_miles": 23,
+    "url": "https://www.centenecommunityicecenter.com/hockey/stick-puck-1"
+  },
+  {
+    "slug": "maryville",
+    "name": "Maryville University Hockey Center",
+    "city": "Chesterfield, MO",
+    "distance_miles": 20,
+    "url": "https://www.maryvilleuhc.com/player-resources/stick-puck/95588"
+  }
+]

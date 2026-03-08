@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//STL Stick & Puck Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:STL Stick & Puck Radar
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:recplex-20260310T111500
+DTSTAMP:20260308T000000Z
+DTSTART;TZID=America/Chicago:20260310T111500
+DTEND;TZID=America/Chicago:20260310T121500
+SUMMARY:Stick & Puck - St. Peters Rec-Plex
+LOCATION:5200 Mexico Rd\, St Peters\, MO 63376
+URL:https://www.stpetersmo.net/484/Ice
+END:VEVENT
+BEGIN:VEVENT
+UID:recplex-20260312T151500
+DTSTAMP:20260308T000000Z
+DTSTART;TZID=America/Chicago:20260312T151500
+DTEND;TZID=America/Chicago:20260312T161500
+SUMMARY:Stick & Puck (12 & Under) - St. Peters Rec-Plex
+LOCATION:5200 Mexico Rd\, St Peters\, MO 63376
+URL:https://www.stpetersmo.net/484/Ice
+END:VEVENT
+BEGIN:VEVENT
+UID:wentzville-20260311T173000
+DTSTAMP:20260308T000000Z
+DTSTART;TZID=America/Chicago:20260311T173000
+DTEND;TZID=America/Chicago:20260311T183000
+SUMMARY:Stick 'N' Puck - Wentzville Ice Arena
+LOCATION:910 Main Plaza Dr\, Wentzville\, MO 63385
+URL:https://www.wentzvillemo.gov/parks-and-recreation/parks-facilities/find-a-park-or-facility/wentzville-ice-arena/
+END:VEVENT
+BEGIN:VEVENT
+UID:centene-20260314T090000
+DTSTAMP:20260308T000000Z
+DTSTART;TZID=America/Chicago:20260314T090000
+DTEND;TZID=America/Chicago:20260314T100000
+SUMMARY:Stick & Puck (Pre-K) - Centene Community Ice Center
+LOCATION:750 Casino Center Dr\, Maryland Heights\, MO 63043
+URL:https://www.centenecommunityicecenter.com/hockey/stick-puck-1
+END:VEVENT
+BEGIN:VEVENT
+UID:maryville-20260317T160000
+DTSTAMP:20260308T000000Z
+DTSTART;TZID=America/Chicago:20260317T160000
+DTEND;TZID=America/Chicago:20260317T170000
+SUMMARY:Stick & Puck - Maryville University Hockey Center
+LOCATION:18383 Chesterfield Airport Rd\, Chesterfield\, MO 63005
+URL:https://www.maryvilleuhc.com/player-resources/stick-puck/95588
+END:VEVENT
+END:VCALENDAR

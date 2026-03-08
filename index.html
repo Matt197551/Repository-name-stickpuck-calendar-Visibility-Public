@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STL Stick & Puck Radar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">St. Charles County hockey radar</p>
+      <h1>STL Stick & Puck Radar</h1>
+      <p class="lede">A lightweight dashboard for sessions near 63376. Filter by rink, age bucket, and calendar month. Export to Apple Calendar with one tap.</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button primary" id="icsLink" href="data/stick_and_puck.ics">Download calendar (.ics)</a>
+      <a class="button" href="README.md">Setup guide</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls card">
+      <div class="field">
+        <label for="monthPicker">Month</label>
+        <input id="monthPicker" type="month" />
+      </div>
+      <div class="field">
+        <label for="rinkFilter">Rink</label>
+        <select id="rinkFilter">
+          <option value="all">All rinks</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ageFilter">Session type</label>
+        <select id="ageFilter">
+          <option value="all">All sessions</option>
+          <option value="all-ages">All ages</option>
+          <option value="youth">Youth / 12U / Pre-K</option>
+          <option value="adult">Adult</option>
+        </select>
+      </div>
+      <div class="field searchbox">
+        <label for="searchInput">Search</label>
+        <input id="searchInput" type="search" placeholder="Try Rec-Plex or 12U" />
+      </div>
+    </section>
+
+    <section class="summary-grid">
+      <article class="card stat"><span id="sessionCount">0</span><small>sessions loaded</small></article>
+      <article class="card stat"><span id="rinkCount">0</span><small>rinks in feed</small></article>
+      <article class="card stat"><span id="monthLabel">-</span><small>selected month</small></article>
+    </section>
+
+    <section class="layout">
+      <aside class="card sidebar">
+        <h2>Rinks</h2>
+        <div id="rinkList"></div>
+      </aside>
+
+      <section class="card feed">
+        <div class="feed-header">
+          <h2>Upcoming sessions</h2>
+          <button class="button" id="copySubscribe">Copy subscription URL pattern</button>
+        </div>
+        <div id="sessionList" class="session-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Apple Calendar friendly hockey planning.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
